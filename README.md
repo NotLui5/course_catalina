@@ -1,2 +1,4 @@
 # course_catalina
-R: meta analysis, prediction model,  survival analysis               |               python: LLM's from scratch
+Learning code skills:
+ R: meta-analysis, prediction model,  survival analysis
+ Python: LLMs from scratch
