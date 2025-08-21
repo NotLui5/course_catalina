@@ -2,13 +2,13 @@ Course CATaLiNa
 ================
 Luis A. Figueroa, Oscar Ponce
 
-| Clase | Tema | Estado | Fecha |
+| Class 🔣 | Issue 🔎 | State 📌 | Date 📆 |
 |:---|:---|:---|:---|
-| 1ra clase | Introducción | Realizada | 20/08/2025 |
-| 2da clase | Effect size, MD, SMD (Lecture until section 3.3.1) | Planeada |  |
-| 3ra clase |  |  |  |
-| 4ta clase |  |  |  |
-| 5ta clase | Tarea de limpieza de base de datos |  |  |
+| 1st clase | Introduction | 🌳 Done | 20/08/2025 |
+| 2nd clase | Effect size, MD, SMD (Lecture until section 3.3.1) | 🌱 Planned | 26/08/2025 |
+| 3rd clase | OR, RR (Lecture until section 3.3.2) | 🌱 Planned |  |
+| 4th clase |  |  |  |
+| 5th clase | Assignment: Cleanning Data Base | 🌱 Planned | 20/09/2025 |
 
 # Meta analysis - R
 
