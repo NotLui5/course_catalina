@@ -5,10 +5,11 @@ Luis A. Figueroa, Oscar Ponce
 | Class 🔣 | Issue 🔎 | State 📌 | Date 📆 |
 |:---|:---|:---|:---|
 | 1st clase | Introduction | 🌳 Done | 20/08/2025 |
-| 2nd clase | Effect size, MD, SMD (Lecture until section 3.3.1) | 🌱 Planned | 26/08/2025 |
-| 3rd clase | OR, RR (Lecture until section 3.3.2) | 🌱 Planned |  |
-| 4th clase |  |  |  |
-| 5th clase | Assignment: Cleanning Data Base | 🌱 Planned | 20/09/2025 |
+| 2nd clase | Effect size, MD, SMD (Lecture until section 3.3.1) | ❌ Postponed | 26/08/2025 |
+| 3rd clase | OR, RR (Lecture until section 3.3.2) | 🌳 Done | 03/09/2025 |
+| 4th clase | Pooling Effect Sizes (Lecture until 4.1. + Main package in R) | 🌱 Planned | 10/09/2025 |
+| 5th clase | Between-Study Heterogeneity + Forest Plots | 🌱 Planned | 17/09/2025 |
+| 6th clase | Assignment: Cleanning Data Base & meta-analyzis | 🌱 Planned | 24/09/2025 |
 
 # Meta analysis - R
 
