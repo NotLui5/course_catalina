@@ -1,38 +1,68 @@
-# Week 8 – From analysis to publication: Writing and presenting results
+# Semana 8 – Matemáticas y extensiones del meta-análisis
 
-## Goal of the week
-By the end of this session you will have drafted a short, publication-ready meta-analysis report (introduction, methods, results, discussion) based on a mini student project, and you will know the main reporting guidelines and submission steps.
+## Objetivo de la semana
+Al terminar esta semana vas a conocer con más profundidad las matemáticas detrás del meta-análisis, incluyendo la estimación de τ², los modelos bayesianos, el meta-análisis de datos individuales y los modelos de varianza robusta, para que puedas elegir el método adecuado según tu pregunta de investigación.
 
-## Introduction
-The course ends by turning code and plots into a coherent manuscript. We review how to report methods and results transparently, how to choose a journal, and how to respond to reviewers.
+## ¿Qué vamos a ver?
+Esta semana profundizamos en los métodos avanzados que complementan el meta-análisis estándar. No es necesario dominar todos los cálculos a mano, pero sí entender cuándo y por qué se usan estas extensiones.
 
-## What you need to know
-- How to structure a manuscript: Title, Abstract, Introduction, Methods, Results, Discussion, References.
-- What to report in the Methods section: search dates, databases, PICO/PECO, inclusion/exclusion criteria, risk-of-bias tool, effect-size measure, pooling model, heterogeneity statistics, software and packages.
-- What to report in the Results section: PRISMA flow diagram, study characteristics table, forest plot, heterogeneity statistics, subgroup/sensitivity analyses, publication-bias assessment.
-- How to write a reproducible Methods section using R Markdown or Quarto.
-- How to prepare figures and tables following journal guidelines (resolution, fonts, file formats).
-- The basics of choosing a target journal, authorship and data sharing.
+## Guía paso a paso para esta semana
 
-## Best resources to reach the goal
-- Reading: [PRISMA 2020 for Abstracts checklist](http://prisma-statement.org/Extensions/Abstracts.aspx).
-- Reading: [Doing Meta-Analysis in R – Reporting and interpretation](https://bookdown.org/MathiasHarrer/Doing_Meta_Analysis_in_R/reporting.html).
-- Reading: [Viechtbauer, metafor.pdf](https://github.com/NotLui5/course_catalina/blob/main/Viechtbauer%2C%20metafor.pdf) – example write-ups.
-- Tool: R Markdown or Quarto to combine text, code and output in one document.
+### Paso 1: Estimación de τ² y sus métodos (45 min)
+1. Lee sobre los métodos de estimación de τ²: DerSimonian-Laird (DL), REML, ML, Hunter-Schmidt (HS), Hedges (HE), Sidik-Jonkman (SJ), Paul-Mendel (PM).
+2. Compara las propiedades de cada método con muestras pequeñas y grandes.
+3. Identifica por qué REML es frecuentemente recomendado.
+4. Lee el artículo: [Methods to estimate the between-study variance and to calculate uncertainty in the estimated overall effect](../resources/Methods%20to%20estimate%20the%20between-study%20variance%20and%20to%20calculate%20uncertainty%20in%20the%20estimated%20ove.pdf).
+5. En R, prueba cambiar el método en `rma()` con `method = "DL"`, `method = "REML"`, `method = "SJ"` y compara los resultados.
 
-## Short task to reinforce knowledge (mini project)
-1. Choose a small data set (the instructor will provide one, or use `dat.bcg` from `metafor`).
-2. Write a one-page protocol with your PICO/PECO question and inclusion criteria.
-3. In R/R Markdown:
-   - calculate effect sizes;
-   - fit and report a random-effects model;
-   - produce a forest plot and a funnel plot;
-   - run one subgroup or sensitivity analysis.
-4. Draft a 4-section report (Introduction, Methods, Results, Discussion) of no more than 1,500 words.
-5. Share your report with a peer for feedback before submitting it to the instructor.
+### Paso 2: Meta-análisis bayesiano (45 min)
+1. Lee qué es un meta-análisis bayesiano y en qué se diferencia del frecuentista.
+2. Entiende los conceptos de prior, verosimilitud y posterior.
+3. Lee el artículo: [Bayesian hypothesis testing and estimation under the marginalized random-effects meta-analysis model](https://pmc.ncbi.nlm.nih.gov/articles/PMC8858292/).
+4. Opcional: instala el paquete `metaBMA` o `brms` y explora un ejemplo.
+5. Reflexiona: ¿cuándo tiene sentido usar un enfoque bayesiano?
 
-## Final goal of the course
-By the end of Week 8 you should feel confident using R for data cleaning and visualisation, understand the core concepts and mathematics of meta-analysis, know how to follow PRISMA guidelines, and be able to use the `metafor` package to produce a reproducible analysis that can be submitted for publication.
+### Paso 3: Meta-análisis de datos individuales (IPD) (45 min)
+1. Lee qué es un meta-análisis de datos individuales (IPD) y cuándo es preferido al agregado.
+2. Lee el artículo: [An Introduction to Individual Participant Data Meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10256124/).
+3. Identifica las ventajas: análisis consistentes, subgrupos con más poder, modelos más flexibles.
+4. Identifica las desventajas: obtención de datos más difícil, más tiempo, más complejidad.
+5. Escribe una pregunta de investigación donde IPD sería claramente mejor que datos agregados.
 
-## Tip for the week
-Your first draft does not need to be perfect; it needs to be complete and transparent. Revisions come later.
+### Paso 4: Modelos de varianza robusta (30 min)
+1. Lee sobre Robust Variance Estimation (RVE) para meta-análisis con efectos correlacionados.
+2. Lee el artículo: [Meta-analysis with Robust Variance Estimation: Expanding the Range of Working Models](https://pubmed.ncbi.nlm.nih.gov/33961175/).
+3. Identifica situaciones donde RVE es útil: múltiples resultados por estudio, múltiples comparaciones.
+4. Opcional: explora el paquete `robumeta` en R.
+
+### Paso 5: Otros tipos de meta-análisis (30 min)
+1. Lee sobre meta-análisis de estudios de series temporales interrumpidas:
+   - [Evaluation of statistical methods used to meta-analyse results from interrupted time series studies: A simulation study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10946504/).
+   - [Comparison of statistical methods used to meta-analyse results from interrupted time series studies: an empirical study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10858609/).
+2. Lee sobre meta-análisis de modelos de predicción:
+   - [A framework for meta-analysis of prediction model studies with binary and time-to-event outcomes](https://journals.sagepub.com/doi/10.1177/0962280218785504).
+   - [A guide to systematic review and meta-analysis of prediction model performance](https://www.bmj.com/content/356/bmj.i6460).
+3. Anota qué tipo de meta-análisis se acerca más a tu área de interés.
+
+### Paso 6: Discutir limitaciones y próximos pasos (15 min)
+1. Escribe una lista de las limitaciones del meta-análisis que has aprendido.
+2. Identifica qué métodos necesitas aprender más a fondo.
+3. Prepara preguntas para la sesión interactiva del sábado.
+
+## Recursos recomendados
+- Lectura: [Methods to estimate the between-study variance and to calculate uncertainty in the estimated overall effect](../resources/Methods%20to%20estimate%20the%20between-study%20variance%20and%20to%20calculate%20uncertainty%20in%20the%20estimated%20ove.pdf).
+- Lectura: [Bayesian hypothesis testing and estimation under the marginalized random-effects meta-analysis model](https://pmc.ncbi.nlm.nih.gov/articles/PMC8858292/).
+- Lectura: [An Introduction to Individual Participant Data Meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10256124/).
+- Lectura: [Meta-analysis with Robust Variance Estimation: Expanding the Range of Working Models](https://pubmed.ncbi.nlm.nih.gov/33961175/).
+- Artículos opcionales sobre series temporales interrumpidas y modelos de predicción (ver arriba).
+
+## Tarea corta para reforzar
+1. Ajusta un modelo de efectos aleatorios con `method = "DL"` y `method = "REML"` usando `dat.bcg`.
+2. Compara el τ² estimado, I² y el efecto combinado entre ambos métodos.
+3. Elige uno de los temas avanzados (bayesiano, IPD o RVE) y resume en 5 líneas cuándo se usa.
+
+## Tiempo estimado de estudio fuera de clase
+Entre 4 y 5 horas distribuidas durante la semana.
+
+## Consejo de la semana
+No necesitas ser experto en todos los métodos avanzados, pero sí saber que existen y cuándo pedir ayuda especializada.
