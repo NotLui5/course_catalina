@@ -7,3 +7,5 @@ inbox
 build-activity.log
 craft.json
 feed.json
+transcript.json
+usage.json
