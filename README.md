@@ -1,8 +1,15 @@
-Course CATaLiNa
+Course Meta-Analysis - Initiative
 ================
 Luis A. Figueroa, Oscar Ponce
 
-8-week Saturday programme (1 hour per interactive session) moving from R basics to meta-analysis fundamentals, PRISMA reporting, and hands-on work with the `metafor` package.
+# Course Meta-analysis and R from Scratch Initiative
+
+*Disclosure: This is not a official course of any references mentioned
+below*
+
+8-week Saturday programm (1 hour per interactive session) moving from R
+basics to meta-analysis fundamentals, PRISMA reporting, and hands-on
+work with the `metafor` package.
 
 | Week | Saturday session | Topic | Main points |
 |:---|:---|:---|:---|
@@ -14,8 +21,6 @@ Luis A. Figueroa, Oscar Ponce
 | 6 | Systematic review workflow | PRISMA and study selection | PRISMA 2020 checklist and flow diagram; protocol, search strategy, screening, risk-of-bias tools |
 | 7 | Meta-analysis in R | The `metafor` package | Fitting models with `rma()`; subgroup and meta-regression analyses; funnel plots and publication bias |
 | 8 | From analysis to publication | Writing and presenting results | Reporting guidelines, tables and figures; interactive student project: analyse and report a mini meta-analysis |
-
-Each session combines a short conceptual overview with live discussion, short demonstrations in R, and time for questions. Between sessions students practise short exercises so that by Week 8 they have a complete, reproducible meta-analysis report they can submit for publication.
 
 # Main Topic - Meta analysis:
 
@@ -33,7 +38,7 @@ Each session combines a short conceptual overview with live discussion, short de
 - Main package in R:
 
   - Search in this repository: [Viechtbauer,
-    metafor.pdf](https://github.com/NotLui5/course_catalina/blob/main/Viechtbauer%2C%20metafor.pdf)
+    metafor.pdf](https://github.com/NotLui5/course_catalina/blob/main/resources/Viechtbauer%2C%20metafor.pdf)
 
 ## Papers to review:
 
