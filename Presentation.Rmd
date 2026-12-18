@@ -7,6 +7,8 @@ output: github_document
 
 # Course Meta-analysis and R from Scratch Initiative
 
+*Disclosure: This is not a official course of any references mentioned below*
+
 8-week Saturday programm (1 hour per interactive session) moving from R basics to meta-analysis fundamentals, PRISMA reporting, and hands-on work with the `metafor` package.
 
 | Week | Saturday session | Topic | Main points |
