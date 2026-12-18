@@ -31,7 +31,7 @@ Each session combines a short conceptual overview with live discussion, short de
   - YouTube video [Instructions to start coding in R](https://www.youtube.com/watch?v=sV5lwAJ7vnQ)
   
   - Main package in R: 
-    - Search in this repository: [Viechtbauer, metafor.pdf](https://github.com/NotLui5/course_catalina/blob/main/Viechtbauer%2C%20metafor.pdf)
+    - Search in this repository: [Viechtbauer, metafor.pdf](https://github.com/NotLui5/course_catalina/blob/main/resources/Viechtbauer%2C%20metafor.pdf)
       
 ## Papers to review:
 
