@@ -11,7 +11,7 @@ output: github_document
 
 *Aviso: este no es un curso oficial de ninguna institución o autor mencionado.*
 
-Programa de **9 sábados con sesiones interactivas de 1 hora**. Partimos desde los conceptos básicos de R, pasamos por la limpieza y manejo de datos, y llegamos a los fundamentos, aplicaciones y matemáticas del meta-análisis, incluyendo las guías PRISMA y el paquete `metafor` de Wolfgang Viechtbauer.
+Programa de **9 sesiones (1/sem) interactivas de ~1 hora**. Partimos desde los conceptos básicos de R, pasamos por la limpieza y manejo de datos, y llegamos a los fundamentos, aplicaciones y matemáticas del meta-análisis, incluyendo las guías PRISMA y el paquete `metafor` de Wolfgang Viechtbauer.
 
 Cada semana incluye un objetivo claro, una guía paso a paso, recursos recomendados, una tarea corta y una estimación del tiempo de estudio fuera de clase. El contenido se revisa durante la semana; la sesión del sábado se usa para resolver dudas y reforzar los conceptos más difíciles.
 
@@ -72,15 +72,6 @@ Cada semana incluye un objetivo claro, una guía paso a paso, recursos recomenda
 ### Análisis de supervivencia en R
 
 - [Playlist de YouTube sobre análisis de supervivencia](https://www.youtube.com/playlist?list=PLqzoL9-eJTNDdnKvep_YHIwk2AMqHhuJ0)
-
-### Modelos de predicción en R
-
-- Libros de Frank E. Harrell Jr.: [hbiostat.org](https://hbiostat.org/)
-
-### LLMs desde cero (Python)
-
-- Libro: *Build a Large Language Model* de Sebastian Raschka ([PDF en este repositorio](resources/LLMs%20from%20scratch.pdf))
-- Repositorio del libro: [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)
 
 ### Curso de limpieza de datos
 
