@@ -57,9 +57,9 @@ Creando [repositorios en GitHub](https://www.youtube.com/watch?v=-RZ03WHqkaY)
 
 ## Recursos recomendados
 - Lectura: [R for Data Science – Caps 2, 4, 6 y 8](https://r4ds.had.co.nz/) (gratis en línea).
-- Lectura: [Posit Cloud – Primeros pasos con R y RStudio](https://posit.cloud/learn/primers/1.2).
+- Lectura: [Posit Cloud – Primeros pasos con R y RStudio](https://docs.posit.co/cloud/get_started/).
 - Video: [Instructions to start coding in R](https://www.youtube.com/watch?v=sV5lwAJ7vnQ).
-- Práctica: paquete `swirl`, curso “R Programming” (`install.packages("swirl")`).
+- Práctica: paquete `swirl`, curso “`R Programming`” (`install.packages("swirl")`) [Sigue las instrucciones](https://github.com/swirldev/swirl_courses).
 
 ## Tarea corta para reforzar
 1. Instala R y RStudio (o abre Posit Cloud).
